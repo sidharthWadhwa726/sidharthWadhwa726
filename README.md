@@ -7,7 +7,7 @@
   <br />
 
   <a href="https://github.com/sidharthWadhwa726"><img src="./assets/button-github.svg" height="36" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/sidharth-wadhwa-664662319/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sidharth-664662319/"><img src="./assets/button-linkedin.svg" height="36" alt="LinkedIn" /></a>
   <a href="mailto:wadhwasidharth84@gmail.com"><img src="./assets/button-email.svg" height="36" alt="Email" /></a>
   <a href="https://codeforces.com/profile/sidharth_wadhwa"><img src="./assets/button-codeforces.svg" height="36" alt="Codeforces" /></a>
 
@@ -20,7 +20,15 @@
 
 ---
 
-### `01 / About me`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-about-mobile.svg" />
+  <img src="./assets/head-about.svg" width="100%" alt="01 / About me" />
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/terminal-mobile.svg" />
+  <img src="./assets/terminal.svg" width="100%" alt="Sidharth, EE undergraduate at IIT Jammu (2028), focused on applied AI and backend development" />
+</picture>
 
 I’m **Sidharth**, an Electrical Engineering undergraduate at **IIT Jammu (2028)**, focused on **software engineering roles in AI/ML and backend development**. I like solving problems across the whole stack: how data enters a system, how a model or retrieval pipeline processes it, and how an API delivers the result reliably.
 
@@ -28,7 +36,23 @@ I’m **Sidharth**, an Electrical Engineering undergraduate at **IIT Jammu (2028
 - **My engineering approach:** clean interfaces, measurable performance, sensible fallbacks, and useful products.
 - **Outside building:** competitive programming — **1,100+ problems** solved across platforms, with a **1522 Codeforces peak rating**.
 
-### `02 / Selected engineering work`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-activity-mobile.svg" />
+  <img src="./assets/head-activity.svg" width="100%" alt="02 / GitHub activity" />
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sidharthWadhwa726/sidharthWadhwa726/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sidharthWadhwa726/sidharthWadhwa726/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/sidharthWadhwa726/sidharthWadhwa726/output/github-contribution-grid-snake-dark.svg" alt="Snake eating Sidharth's GitHub contribution graph" width="100%" />
+  </picture>
+</p>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-work-mobile.svg" />
+  <img src="./assets/head-work.svg" width="100%" alt="03 / Selected engineering work" />
+</picture>
 
 <table>
   <tr>
@@ -67,7 +91,10 @@ I’m **Sidharth**, an Electrical Engineering undergraduate at **IIT Jammu (2028
 
 **Additional build — PrepForge:** An AI-powered interview-preparation platform built with **React, Node.js, MongoDB, JWT, Gemini, and Puppeteer**. It turns résumé data into tailored study plans and PDF exports. *Source repository is not currently public.*
 
-### `03 / The tools I use`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-tools-mobile.svg" />
+  <img src="./assets/head-tools.svg" width="100%" alt="04 / The tools I use" />
+</picture>
 
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg" />
@@ -85,36 +112,26 @@ I’m **Sidharth**, an Electrical Engineering undergraduate at **IIT Jammu (2028
 
 </details>
 
-### `04 / Highlights beyond the code`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-highlights-mobile.svg" />
+  <img src="./assets/head-highlights.svg" width="100%" alt="05 / Highlights beyond the code" />
+</picture>
 
-| Engineering and problem solving | Highlights |
-|:--|:--|
-| **NTIRE 2026** | **4th globally** in Bitstream-Corrupted Video Restoration (team result) |
-| **Competitive programming** | Codeforces **Specialist** · peak rating **1522** |
-| **Algorithms** | **1,100+** problems solved across LeetCode and Codeforces |
-| **Mentoring** | Mentored **50+ students** in competitive programming and ML topics |
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/highlights-mobile.svg" />
+  <img src="./assets/highlights.svg" width="100%" alt="4th globally at NTIRE 2026 (team); Codeforces Specialist, peak 1522; 1,100+ problems solved; 50+ students mentored" />
+</picture>
 
-### `05 / GitHub activity`
-
-> I care more about shipping useful code than optimizing contribution charts. Browse the repositories above or [explore my public activity](https://github.com/sidharthWadhwa726?tab=overview).
-
-<h2 align="center">GitHub Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/sidharthWadhwa726/sidharthWadhwa726/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-</p>
-
-### `06 / Contact`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/head-contact-mobile.svg" />
+  <img src="./assets/head-contact.svg" width="100%" alt="06 / Contact" />
+</picture>
 
 <a href="mailto:wadhwasidharth84@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let's build something useful — get in touch" /></a>
 
 <p align="center">
   <a href="mailto:wadhwasidharth84@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/sidharth-664662319/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/sidharth-wadhwa-664662319/">LinkedIn</a> ·
   <a href="https://github.com/sidharthWadhwa726">GitHub</a> ·
   <a href="https://codeforces.com/profile/sidharth_wadhwa">Codeforces</a>
 </p>
